@@ -2,108 +2,150 @@
 
 const GAME_DATA = {
   categoriesRound1: [
+
+    // ──────────────────────────────────────────
+    // 1. ALLGEMEINWISSEN
+    // ──────────────────────────────────────────
+    {
+      name: "Allgemeinwissen",
+      questions: [
+        { value: 100, question: "Wie viele Kontinente hat die Erde?", answer: "7" },
+        { value: 200, question: "Was ist die chemische Formel von Wasser?", answer: "H₂O" },
+        { value: 300, question: "Welche Sprache hat weltweit die meisten Muttersprachler?", answer: "Mandarin (Chinesisch)" },
+        { value: 400, question: "In welchem Jahr wurde die Berliner Mauer gebaut?", answer: "1961" },
+        { value: 500, question: "Wie heisst der Effekt, bei dem sich Licht in einem Medium langsamer bewegt als im Vakuum und deshalb gebrochen wird?", answer: "Brechung (Refraktion)" }
+      ]
+    },
+
+    // ──────────────────────────────────────────
+    // 2. MARVEL MCU
+    // ──────────────────────────────────────────
+    {
+      name: "Marvel MCU",
+      questions: [
+        { value: 100, question: "In welchem Film tritt Spider-Man zum ersten Mal im Marvel Cinematic Universe auf?", answer: "Captain America: Civil War (2016)" },
+        { value: 200, question: "Welche Farbe hat der Reality Stone (auch bekannt als Aether)?", answer: "Rot" },
+        { value: 300, question: "Welcher Infinity Stone befindet sich in Visions Stirn?", answer: "Mind Stone (Gedanken-Stein)" },
+        { value: 400, question: "Wie lautet der bürgerliche Name von Killmonger in Black Panther?", answer: "Erik Stevens (N'Jadaka)" },
+        { value: 500, question: "Auf welchem Planeten befindet sich laut Red Skull der Soul Stone?", answer: "Vormir" }
+      ]
+    },
+
+    // ──────────────────────────────────────────
+    // 3. ZURÜCK IN DIE SCHULE
+    // ──────────────────────────────────────────
     {
       name: "Zurück in die Schule",
       questions: [
-        { value: 100, question: "Welche Farbe leuchtet bei einer Ampel ganz oben?", answer: "Rot" },
-        { value: 200, question: "Nenne alle bestimmten Artikel in der Grammatik", answer: "Der Die Das" },
-        { value: 300, question: "Wie nennt man ein Wort, das das Gegenteil eines anderen Wortes bedeutet", answer: "Antonym" },
-        { value: 400, question: "Welches chemische Element ist \"NE\"?", answer: "Neon" },
-        { value: 500, question: "Wie heissen die Kraftwerke der Zelle?", answer: "Mitochondrien" }
+        { value: 100, question: "Was ist 12 × 12?", answer: "144" },
+        { value: 200, question: "In welchem Jahr endete der Zweite Weltkrieg?", answer: "1945" },
+        { value: 300, question: "Wie lautet der Satz des Pythagoras?", answer: "a² + b² = c²" },
+        { value: 400, question: "Wie heisst das Gesetz, das besagt: Kraft = Masse × Beschleunigung?", answer: "Zweites Newtonsches Gesetz (F = m × a)" },
+        { value: 500, question: "Welches Element hat die Ordnungszahl 79 im Periodensystem?", answer: "Gold (Au)" }
       ]
     },
-    {
-      name: "Körper & Gesundheit",
-      questions: [
-        { value: 100, question: "Wie nennt man die Gesamtheit aller Knochen in unserem Körper?", answer: "Skelett" },
-        { value: 200, question: "Welches ist Flächenmässig das grösste Organ des menschlichen Körpers?", answer: "die Haut" },
-        { value: 300, question: "Wie viele Knochen hat ein erwachsener Mensch?", answer: "206" },
-        { value: 400, question: "Welches dieser Organe besitzt die erstaunliche Fähigkeit, sich fast vollständig zu regenerieren, selbst wenn große Teile davon entfernt werden?", answer: "die Leber" },
-        { value: 500, question: "Was passiert im Körper beim sogennanten Patellarsehnenreflex?", answer: "Das Bein schnellt nach vorn" }
-      ]
-    },
-    {
-      name: "Gesetze",
-      questions: [
-        { value: 100, question: "Was muss man bei der \"Rettungsgasse\" machen", answer: "bei Stau nach links/rechts fahren, damit in der Mitte eine Gasse bleibt" },
-        { value: 200, question: "Ab welchem Alter sind Deutsche gesetzlich dazu verpflichtet, einen gültigen Ausweis zu besitzen?", answer: "ab 16 Jahren" },
-        { value: 300, question: "Wie nennt man das Recht, bei einer Aussage vor Gericht zu schweigen, damit man sich nicht selbst belastet?", answer: "Aussageverweigerungsrecht" },
-        { value: 400, question: "Wenn du Geld findest und im Fundbüro abgibst: Ab welchem Wert musst du den Fund gesetzlich melden?", answer: "ab 10 Franken" },
-        { value: 500, question: "Was ist die Grundvoraussetzung damit eine Tat als \"Notwehr\" (§ 32 StGB) gilt?", answer: "dass ein gegenwärtiger, rechtswidriger Angriff vorliegt" }
-      ]
-    },
-    {
-      name: "Flaggen",
-      questions: [
-        { value: 100, type: "image", question: "Welche Flagge ist das?", answer: "Tunesien", imageUrl: "/images/r1_wer_100.jpg" },
-        { value: 200, type: "image", question: "Welche Flagge ist das?", answer: "Georgien", imageUrl: "/images/r1_wer_200.jpg" },
-        { value: 300, type: "image", question: "Welche Flagge ist das?", answer: "Pakistan", imageUrl: "/images/r1_wer_300.jpg" },
-        { value: 400, type: "image", question: "Welche Flagge ist das?", answer: "Gabun", imageUrl: "/images/r1_wer_400.jpg" },
-        { value: 500, type: "image", question: "Welche Flagge ist das?", answer: "Kambodscha", imageUrl: "/images/r1_wer_500.jpg" }
-      ]
-    },
-    {
-      name: "Schätzen",
-      questions: [
-        { value: 100, type: "estimate", timeLimit: 30, question: "Wie viele Tasten hat ein klassisches Klavier?", answer: "88" },
-        { value: 200, type: "estimate", timeLimit: 30, question: "Wie viele Tage hat ein Schaltjahr?", answer: "366" },
-        { value: 300, type: "estimate", timeLimit: 30, question: "Wie hoch ist der Eiffelturm in Paris ungefähr in Metern?", answer: "330" },
-        { value: 400, type: "estimate", timeLimit: 35, question: "Wie viele Kilometer lang ist der Nil ungefähr", answer: "6650" },
-        { value: 500, type: "estimate", timeLimit: 40, question: "Wie viele Knochen hat ein neugeborenes Baby ungefähr?", answer: "300" }
-      ]
-    }
-  ],
-  
-  categoriesRound2: [
-    {
-      name: "Filme & Serien",
-      questions: [
-        { value: 100, question: "Welche Zeichentrick-Familie lebt in Springfield?", answer: "Die Simpsons" },
-        { value: 200, question: "Aus was besteht das Schild von Captain America?", answer: "Vibranium" },
-        { value: 300, question: "In welches Haus überlegt der sprechende Hut Harry Potter zu stecken, entscheidet sich aber doch um?", answer: "Slytherin" },
-        { value: 400, question: "பWie lautet der Name des Gefängnisses, in dem Joker in The Dark Knight zeitweise eingesperrt ist?", answer: "Arkham Asylum" },
-        { value: 500, question: "In Squid Game tragen die Wärter Masken mit verschiedenen Symbolen, welches dieser Symbole steht für niedrigsten Rang", answer: "Kreis" }
-      ]
-    },
+
+    // ──────────────────────────────────────────
+    // 4. ERDKUNDE
+    // ──────────────────────────────────────────
     {
       name: "Erdkunde",
       questions: [
-        { value: 100, question: "Wie heisst der tiefste Punkt der Erde?", answer: "Marianengraben" },
-        { value: 200, question: "Welche Weltmetropole liegt als einzige Stadt der Welt auf 2 Kontinenten?", answer: "Istanbul" },
-        { value: 300, question: "Welche 2 Länder haben die meisten direkten Nachbarstaaten?", answer: "Russland & China (jeweils 14)" },
-        { value: 400, question: "Welcher Fluss fließt durch die meisten Länder der Welt?", answer: "die Donau" },
-        { value: 500, question: "Was ist die Hauptstadt von Äthiopien?", answer: "Addis Abeba" }
+        { value: 100, question: "Was ist die Hauptstadt von Australien?", answer: "Canberra" },
+        { value: 200, question: "Welcher Fluss ist der längste der Welt?", answer: "Nil (ca. 6.650 km)" },
+        { value: 300, question: "In welchem Land liegt der Kilimandscharo?", answer: "Tansania" },
+        { value: 400, question: "Wie heisst die Meerenge zwischen Spanien und Marokko?", answer: "Strasse von Gibraltar" },
+        { value: 500, question: "Welcher Ozean ist flächenmässig der kleinste der Erde?", answer: "Arktischer Ozean (Nordpolarmeer)" }
       ]
     },
+
+    // ──────────────────────────────────────────
+    // 5. SPORT
+    // ──────────────────────────────────────────
     {
-      name: "Abkürzungen",
+      name: "Sport",
       questions: [
-        { value: 100, question: "Für was steht PKW", answer: "Personenkraftwagen" },
-        { value: 200, question: "Für was steht WLAN?", answer: "Wireless Local Area Network" },
-        { value: 300, question: "Der Name der dänischen Klemmbausteine Lego ist eine Abkürzung für den dänischen Ausdruck Leg Godt. Was bedeutet das auf Deutsch?", answer: "Spiel gut" },
-        { value: 400, question: "Wofür steht PDF?", answer: "Portable Document Format" },
-        { value: 500, question: "Wofür steht ISBN (Nummer für Bücher)?", answer: "Internationale Standartbuchnummer" }
-      ]
-    },
-    {
-      name: "Adolf Hitler",
-      questions: [
-        { value: 100, question: "Ich bin das einzige Land der Welt, das sowohl in Europa als auch in Asien liegt und Istanbul besitzt.", answer: "Was ist die Türkei?" },
-        { Value: 200, question: "Ich bin das chemische Element mit dem Symbol Au.", answer: "Was ist Gold?" },
-        { Value: 300, question: "Ich bin der Planet mit den meisten bekannten Monden in unserem Sonnensystem.", answer: "Was ist Saturn?" },
-        { Value: 400, question: "Ich bin die Programmiersprache, die nach einer britischen Comedygruppe benannt wurde.", answer: "Was ist Python?" },
-        { Value: 500, question: "Ich bin das einzige chemische Element, dessen Symbol nicht aus seinem heutigen deutschen oder englischen Namen stammt, sondern vom lateinischen „Hydrargyrum", answer: "Was ist Quecksilber?" }
-      ]
-    },
-    {
-      name: "மதிப்பீடு/auswerten",
-      questions: [
-        { value: 100, type: "estimate", timeLimit: 30, question: "Wie viele Minuten hat ein Tag??", answer: "1440" },
-        { value: 200, type: "estimate", timeLimit: 30, question: "Wie viele Stockwerke hat der Eiffelturm für Besucher zugänglich? (ca.)", answer: "3" },
-        { value: 300, type: "estimate", timeLimit: 30, question: "Wie schnell kann ein Gepard ungefähr laufen (in km/h)?", answer: "120" },
-        { value: 400, type: "estimate", timeLimit: 35, question: "Wie viele Knochen befinden sich ungefähr allein im menschlichen Fuß?", answer: "26" },
-        { value: 500, type: "estimate", timeLimit: 40, question: "Wie viele Kilometer entfernt ist der Mond ungefähr von der Erde?", answer: "384400" }
+        { value: 100, question: "In welcher Stadt fanden die Olympischen Sommerspiele 2020 statt?", answer: "Tokio (Japan)" },
+        { value: 200, question: "In welcher Stadt fanden die ersten modernen Olympischen Spiele 1896 statt?", answer: "Athen (Griechenland)" },
+        { value: 300, question: "Welches Land hat die meisten Fussball-Weltmeistertitel gewonnen?", answer: "Brasilien (5 Titel)" },
+        { value: 400, question: "Wie heisst der Wettkampf, bei dem Athleten 100m, Hochsprung, Kugelstosson und weitere 7 Disziplinen absolvieren?", answer: "Zehnkampf (Decathlon)" },
+        { value: 500, question: "In welchem Jahr und welcher Stadt gewann die Schweiz ihren bislang einzigen Fussball-WM-Halbfinaleinzug?", answer: "1954 in der Schweiz selbst (Gastgeber)" }
       ]
     }
+
+  ],
+
+  categoriesRound2: [
+
+    // ──────────────────────────────────────────
+    // 6. SCHÄTZFRAGEN (alle 300 Punkte, nur Zahlen!)
+    // ──────────────────────────────────────────
+    {
+      name: "Schätzfragen",
+      questions: [
+        { value: 300, type: "estimate", timeLimit: 30, question: "Wie viele Kilometer ist die Chinesische Mauer lang? (Gesamtlänge aller Abschnitte) – Antworte nur mit einer Zahl!", answer: "21196" },
+        { value: 300, type: "estimate", timeLimit: 30, question: "Wie viele Knochen hat ein erwachsener Mensch? – Antworte nur mit einer Zahl!", answer: "206" },
+        { value: 300, type: "estimate", timeLimit: 30, question: "Wie viele Kilometer liegt die Erde durchschnittlich von der Sonne entfernt? – Antworte nur mit einer Zahl!", answer: "150000000" },
+        { value: 300, type: "estimate", timeLimit: 30, question: "Wie viele Mal schlägt das menschliche Herz durchschnittlich pro Jahr? – Antworte nur mit einer Zahl!", answer: "37500000" },
+        { value: 300, type: "estimate", timeLimit: 30, question: "Wie viele Atome befinden sich ungefähr in einem 10 cm langen menschlichen Haar? – Antworte nur mit einer Zahl!", answer: "5000000000000000000" }
+      ]
+    },
+
+    // ──────────────────────────────────────────
+    // 7. FILM & KINO
+    // ──────────────────────────────────────────
+    {
+      name: "Film & Kino",
+      questions: [
+        { value: 200, question: "Welcher Schauspieler spielte den Joker in 'The Dark Knight' und starb kurz nach den Dreharbeiten?", answer: "Heath Ledger" },
+        { value: 400, question: "In welchem Film sagt jemand den berühmten Satz: «Ich sehe tote Menschen»?", answer: "The Sixth Sense (1999)" },
+        { value: 600, question: "Wie heisst der Regisseur von Inception, Interstellar und The Dark Knight?", answer: "Christopher Nolan" },
+        { value: 800, question: "In welchem Land spielt der Film «Parasite» (2019), der als erster nicht-englischsprachiger Film den Oscar für den besten Film gewann?", answer: "Südkorea" },
+        { value: 1000, question: "Wie heisst der japanische Animationsfilm von Hayao Miyazaki, der 2003 den Oscar für den besten Animationsfilm gewann?", answer: "Chihiros Reise ins Zauberland (Spirited Away)" }
+      ]
+    },
+
+    // ──────────────────────────────────────────
+    // 8. MUSIK
+    // ──────────────────────────────────────────
+    {
+      name: "Musik",
+      questions: [
+        { value: 200, question: "Welche Band sang «Bohemian Rhapsody»?", answer: "Queen" },
+        { value: 400, question: "In welcher Stadt wurde das berühmte Beatles-Album «Abbey Road» aufgenommen?", answer: "London" },
+        { value: 600, question: "Wie heisst Michael Jacksons berühmter Tanzschritt, bei dem er sich scheinbar rückwärts bewegt?", answer: "Moonwalk" },
+        { value: 800, question: "Welche Sängerin ist unter dem bürgerlichen Namen Stefani Joanne Angelina Germanotta bekannt?", answer: "Lady Gaga" },
+        { value: 1000, question: "In welchem Jahr erschien Michael Jacksons Album «Thriller», das meistverkaufte Album aller Zeiten?", answer: "1982" }
+      ]
+    },
+
+    // ──────────────────────────────────────────
+    // 9. WISSENSCHAFT & NATUR
+    // ──────────────────────────────────────────
+    {
+      name: "Wissenschaft & Natur",
+      questions: [
+        { value: 200, question: "Welches Tier ist das grösste Landsäugetier der Erde?", answer: "Afrikanischer Elefant" },
+        { value: 400, question: "Was misst die Richterskala?", answer: "Die Stärke von Erdbeben" },
+        { value: 600, question: "Wie heisst der Prozess, bei dem Pflanzen Sonnenlicht in Energie umwandeln?", answer: "Photosynthese" },
+        { value: 800, question: "Welches ist das einzige Metall, das bei Raumtemperatur flüssig ist?", answer: "Quecksilber (Hg)" },
+        { value: 1000, question: "Wie heisst das Phänomen, bei dem ein Quantenteilchen scheinbar gleichzeitig an zwei Orten existiert, bis es beobachtet wird?", answer: "Quantensuperposition (Schrödinger-Prinzip)" }
+      ]
+    },
+
+    // ──────────────────────────────────────────
+    // 10. GESCHICHTE
+    // ──────────────────────────────────────────
+    {
+      name: "Geschichte",
+      questions: [
+        { value: 200, question: "In welchem Jahr entdeckte Kolumbus Amerika?", answer: "1492" },
+        { value: 400, question: "Wie hiess die erste Atombombe, die im Zweiten Weltkrieg abgeworfen wurde?", answer: "Little Boy (auf Hiroshima, 6. August 1945)" },
+        { value: 600, question: "Welches Ereignis löste offiziell den Ersten Weltkrieg aus?", answer: "Die Ermordung von Erzherzog Franz Ferdinand in Sarajevo (1914)" },
+        { value: 800, question: "Wer war der erste Mensch, der den Südpol erreichte, und in welchem Jahr?", answer: "Roald Amundsen – 1911" },
+        { value: 1000, question: "Welches antike Bauwerk liess Kaiser Hadrian in Britannien errichten, um das Römische Reich von den nördlichen Stämmen zu schützen?", answer: "Hadrianswall – fertiggestellt ca. 128 n. Chr." }
+      ]
+    }
+
   ]
 };
