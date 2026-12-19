@@ -46,16 +46,16 @@ const GAME_DATA = {
     },
 
     // ──────────────────────────────────────────
-    // 4. TIERE
+    // 4. WER IST DAS? (Bild wird angezeigt)
     // ──────────────────────────────────────────
     {
-      name: "Tiere",
+      name: "Wer ist das?",
       questions: [
-        { value: 100, question: "Welches ist das schnellste Landtier der Welt?", answer: "Gepard" },
-        { value: 200, question: "Wie viele Beine hat eine Spinne?", answer: "8" },
-        { value: 300, question: "Welches Säugetier kann als einziges aktiv fliegen?", answer: "Fledermaus" },
-        { value: 400, question: "Wie viele Herzen hat ein Oktopus?", answer: "3" },
-        { value: 500, question: "Welche Farbe hat die Haut eines Eisbären unter dem Fell?", answer: "Schwarz" }
+        { value: 100, type: "image", question: "Wer ist das?", answer: "Cristiano Ronaldo", imageUrl: "/images/wer_100.jpg" },
+        { value: 200, type: "image", question: "Wer ist das?", answer: "Rihanna", imageUrl: "/images/wer_200.jpg" },
+        { value: 300, type: "image", question: "Wer ist das?", answer: "Xherdan Shaqiri", imageUrl: "/images/wer_300.jpg" },
+        { value: 400, type: "image", question: "Wer ist das?", answer: "Lara Gut-Behrami", imageUrl: "/images/wer_400.jpg" },
+        { value: 500, type: "image", question: "Wer ist das?", answer: "Alain Berset (Alt-Bundesrat)", imageUrl: "/images/wer_500.jpg" }
       ]
     },
 
