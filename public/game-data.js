@@ -134,16 +134,16 @@ const GAME_DATA = {
     },
 
     // ──────────────────────────────────────────
-    // 10. BUNT GEMISCHT
+    // 10. BILDERRÄTSEL: FLAGGEN (Bild wird angezeigt)
     // ──────────────────────────────────────────
     {
-      name: "Bunt gemischt",
+      name: "Welche Flagge?",
       questions: [
-        { value: 200, question: "Was ist die Hauptstadt von Kanada?", answer: "Ottawa" },
-        { value: 400, question: "Wie viele Zähne hat ein erwachsener Mensch inklusive Weisheitszähne?", answer: "32" },
-        { value: 600, question: "Wie heisst die Währung von Japan?", answer: "Yen" },
-        { value: 800, question: "Welcher Planet unseres Sonnensystems ist der heisseste?", answer: "Venus (nicht Merkur!)" },
-        { value: 1000, question: "Wofür stand die Abkürzung «CERN» ursprünglich?", answer: "Conseil Européen pour la Recherche Nucléaire" }
+        { value: 200, type: "image", question: "Welches Land hat diese Flagge?", answer: "Japan", imageUrl: "/images/flag_japan.jpg" },
+        { value: 400, type: "image", question: "Welches Land hat diese Flagge?", answer: "Schweden", imageUrl: "/images/flag_schweden.jpg" },
+        { value: 600, type: "image", question: "Welches Land hat diese Flagge?", answer: "Griechenland", imageUrl: "/images/flag_griechenland.jpg" },
+        { value: 800, type: "image", question: "Welches Land hat diese Flagge?", answer: "Bangladesch", imageUrl: "/images/flag_bangladesch.jpg" },
+        { value: 1000, type: "image", question: "Welches Land hat diese Flagge?", answer: "Laos", imageUrl: "/images/flag_laos.jpg" }
       ]
     }
 
