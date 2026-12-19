@@ -565,18 +565,18 @@ function updateBuzzerIndicator() {
 // Board
 // ===============================
 const categoriesR1 = [
-  { name: "தமிழ் சினிமா", questions: [100,200,300,400,500].map(v => ({value:v})) },
-  { name: "தமிழ் பண்பாடு", questions: [100,200,300,400,500].map(v => ({value:v})) },
-  { name: "தமிழ் உணவு", questions: [100,200,300,400,500].map(v => ({value:v})) },
-  { name: "யார் இது?", questions: [100,200,300,400,500].map(v => ({value:v})) },
-  { name: "மதிப்பீடு", questions: [100,200,300,400,500].map(v => ({value:v})) },
+  { name: "Schweiz", questions: [100,200,300,400,500].map(v => ({value:v})) },
+  { name: "Hip-Hop & Rap", questions: [100,200,300,400,500].map(v => ({value:v})) },
+  { name: "Essen & Trinken", questions: [100,200,300,400,500].map(v => ({value:v})) },
+  { name: "Wer ist das?", questions: [100,200,300,400,500].map(v => ({value:v})) },
+  { name: "Internet & Tech", questions: [100,200,300,400,500].map(v => ({value:v})) },
 ];
 const categoriesR2 = [
-  { name: "பொது அறிவு", questions: [100,200,300,400,500].map(v => ({value:v})) },
-  { name: "தமிழ்நாடு", questions: [100,200,300,400,500].map(v => ({value:v})) },
-  { name: "விளையாட்டு & உலகம்", questions: [100,200,300,400,500].map(v => ({value:v})) },
-  { name: "யார்/என்ன இது?", questions: [100,200,300,400,500].map(v => ({value:v})) },
-  { name: "மதிப்பீடு", questions: [100,200,300,400,500].map(v => ({value:v})) },
+  { name: "Schätzfragen", questions: [100,200,300,400,500].map(v => ({value:v})) },
+  { name: "Filme & Serien", questions: [100,200,300,400,500].map(v => ({value:v})) },
+  { name: "Musik", questions: [100,200,300,400,500].map(v => ({value:v})) },
+  { name: "Sport", questions: [100,200,300,400,500].map(v => ({value:v})) },
+  { name: "Welche Flagge?", questions: [100,200,300,400,500].map(v => ({value:v})) },
 ];
 
 function getCategories() { if (typeof GAME_DATA !== "undefined") return currentRound >= 2 ? GAME_DATA.categoriesRound2 : GAME_DATA.categoriesRound1; return currentRound >= 2 ? categoriesR2 : categoriesR1; }
