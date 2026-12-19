@@ -579,7 +579,7 @@ const categoriesR2 = [
   { name: "மதிப்பீடு", questions: [100,200,300,400,500].map(v => ({value:v})) },
 ];
 
-function getCategories() { return currentRound >= 2 ? categoriesR2 : categoriesR1; }
+function getCategories() { if (typeof GAME_DATA !== "undefined") return currentRound >= 2 ? GAME_DATA.categoriesRound2 : GAME_DATA.categoriesRound1; return currentRound >= 2 ? categoriesR2 : categoriesR1; }
 function getMult() { return currentRound >= 2 ? 2 : 1; }
 
 function buildBoard() {

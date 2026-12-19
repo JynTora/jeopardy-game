@@ -212,6 +212,7 @@ const categoriesRound2 = [
 ];
 
 function getCategories() {
+  if (typeof GAME_DATA !== "undefined") return currentRound >= 2 ? GAME_DATA.categoriesRound2 : GAME_DATA.categoriesRound1;
   return currentRound >= 2 ? categoriesRound2 : categoriesRound1;
 }
 
