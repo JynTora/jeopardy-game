@@ -4,72 +4,72 @@ const GAME_DATA = {
   categoriesRound1: [
 
     // ──────────────────────────────────────────
-    // 1. ALLGEMEINWISSEN
+    // 1. SCHWEIZ
     // ──────────────────────────────────────────
     {
-      name: "Allgemeinwissen",
+      name: "Schweiz",
       questions: [
-        { value: 100, question: "Wie viele Kontinente hat die Erde?", answer: "7" },
-        { value: 200, question: "Was ist die chemische Formel von Wasser?", answer: "H₂O" },
-        { value: 300, question: "Welche Sprache hat weltweit die meisten Muttersprachler?", answer: "Mandarin (Chinesisch)" },
-        { value: 400, question: "In welchem Jahr wurde die Berliner Mauer gebaut?", answer: "1961" },
-        { value: 500, question: "Wie heisst der Effekt, bei dem sich Licht in einem Medium langsamer bewegt als im Vakuum und deshalb gebrochen wird?", answer: "Brechung (Refraktion)" }
+        { value: 100, question: "Wie viele Kantone hat die Schweiz?", answer: "26" },
+        { value: 200, question: "Welcher Fluss fliesst durch Basel?", answer: "Rhein" },
+        { value: 300, question: "Wie heisst der höchste Berg der Schweiz?", answer: "Dufourspitze (4634 m, Monte-Rosa-Massiv)" },
+        { value: 400, question: "Auf welches Jahr ist der Bundesbrief datiert, der als Gründung der Eidgenossenschaft gilt?", answer: "1291" },
+        { value: 500, question: "Welcher ist der flächenmässig grösste Kanton der Schweiz?", answer: "Graubünden" }
       ]
     },
 
     // ──────────────────────────────────────────
-    // 2. MARVEL MCU
+    // 2. HIP-HOP & RAP
     // ──────────────────────────────────────────
     {
-      name: "Marvel MCU",
+      name: "Hip-Hop & Rap",
       questions: [
-        { value: 100, question: "In welchem Film tritt Spider-Man zum ersten Mal im Marvel Cinematic Universe auf?", answer: "Captain America: Civil War (2016)" },
-        { value: 200, question: "Welche Farbe hat der Reality Stone (auch bekannt als Aether)?", answer: "Rot" },
-        { value: 300, question: "Welcher Infinity Stone befindet sich in Visions Stirn?", answer: "Mind Stone (Gedanken-Stein)" },
-        { value: 400, question: "Wie lautet der bürgerliche Name von Killmonger in Black Panther?", answer: "Erik Stevens (N'Jadaka)" },
-        { value: 500, question: "Auf welchem Planeten befindet sich laut Red Skull der Soul Stone?", answer: "Vormir" }
+        { value: 100, question: "Wie heisst das Alter Ego von Eminem?", answer: "Slim Shady" },
+        { value: 200, question: "Aus welcher Stadt kommt Drake?", answer: "Toronto (Kanada)" },
+        { value: 300, question: "Welcher Rapper veröffentlichte das Album «To Pimp a Butterfly»?", answer: "Kendrick Lamar" },
+        { value: 400, question: "Wie lautet der bürgerliche Name von Jay-Z?", answer: "Shawn Carter" },
+        { value: 500, question: "Wie heisst das Debütalbum von The Notorious B.I.G. aus dem Jahr 1994?", answer: "Ready to Die" }
       ]
     },
 
     // ──────────────────────────────────────────
-    // 3. ZURÜCK IN DIE SCHULE
+    // 3. ESSEN & TRINKEN
     // ──────────────────────────────────────────
     {
-      name: "Zurück in die Schule",
+      name: "Essen & Trinken",
       questions: [
-        { value: 100, question: "Was ist 12 × 12?", answer: "144" },
-        { value: 200, question: "In welchem Jahr endete der Zweite Weltkrieg?", answer: "1945" },
-        { value: 300, question: "Wie lautet der Satz des Pythagoras?", answer: "a² + b² = c²" },
-        { value: 400, question: "Wie heisst das Gesetz, das besagt: Kraft = Masse × Beschleunigung?", answer: "Zweites Newtonsches Gesetz (F = m × a)" },
-        { value: 500, question: "Welches Element hat die Ordnungszahl 79 im Periodensystem?", answer: "Gold (Au)" }
+        { value: 100, question: "Aus welchem Land stammt die Pizza Margherita?", answer: "Italien" },
+        { value: 200, question: "Was ist die Hauptzutat von Guacamole?", answer: "Avocado" },
+        { value: 300, question: "Welches Gewürz gilt als das teuerste der Welt?", answer: "Safran" },
+        { value: 400, question: "Aus welcher Bohne wird Tofu hergestellt?", answer: "Sojabohne" },
+        { value: 500, question: "Wie heisst die Skala, mit der die Schärfe von Chilis gemessen wird?", answer: "Scoville-Skala" }
       ]
     },
 
     // ──────────────────────────────────────────
-    // 4. ERDKUNDE
+    // 4. TIERE
     // ──────────────────────────────────────────
     {
-      name: "Erdkunde",
+      name: "Tiere",
       questions: [
-        { value: 100, question: "Was ist die Hauptstadt von Australien?", answer: "Canberra" },
-        { value: 200, question: "Welcher Fluss ist der längste der Welt?", answer: "Nil (ca. 6.650 km)" },
-        { value: 300, question: "In welchem Land liegt der Kilimandscharo?", answer: "Tansania" },
-        { value: 400, question: "Wie heisst die Meerenge zwischen Spanien und Marokko?", answer: "Strasse von Gibraltar" },
-        { value: 500, question: "Welcher Ozean ist flächenmässig der kleinste der Erde?", answer: "Arktischer Ozean (Nordpolarmeer)" }
+        { value: 100, question: "Welches ist das schnellste Landtier der Welt?", answer: "Gepard" },
+        { value: 200, question: "Wie viele Beine hat eine Spinne?", answer: "8" },
+        { value: 300, question: "Welches Säugetier kann als einziges aktiv fliegen?", answer: "Fledermaus" },
+        { value: 400, question: "Wie viele Herzen hat ein Oktopus?", answer: "3" },
+        { value: 500, question: "Welche Farbe hat die Haut eines Eisbären unter dem Fell?", answer: "Schwarz" }
       ]
     },
 
     // ──────────────────────────────────────────
-    // 5. SPORT
+    // 5. INTERNET & TECH
     // ──────────────────────────────────────────
     {
-      name: "Sport",
+      name: "Internet & Tech",
       questions: [
-        { value: 100, question: "In welcher Stadt fanden die Olympischen Sommerspiele 2020 statt?", answer: "Tokio (Japan)" },
-        { value: 200, question: "In welcher Stadt fanden die ersten modernen Olympischen Spiele 1896 statt?", answer: "Athen (Griechenland)" },
-        { value: 300, question: "Welches Land hat die meisten Fussball-Weltmeistertitel gewonnen?", answer: "Brasilien (5 Titel)" },
-        { value: 400, question: "Wie heisst der Wettkampf, bei dem Athleten 100m, Hochsprung, Kugelstosson und weitere 7 Disziplinen absolvieren?", answer: "Zehnkampf (Decathlon)" },
-        { value: 500, question: "In welchem Jahr und welcher Stadt gewann die Schweiz ihren bislang einzigen Fussball-WM-Halbfinaleinzug?", answer: "1954 in der Schweiz selbst (Gastgeber)" }
+        { value: 100, question: "Welchem Konzern gehört Instagram?", answer: "Meta (früher Facebook)" },
+        { value: 200, question: "Welche App gehört dem chinesischen Unternehmen ByteDance?", answer: "TikTok" },
+        { value: 300, question: "Wofür steht «www» in Internetadressen?", answer: "World Wide Web" },
+        { value: 400, question: "In welchem Jahr wurde Facebook gegründet?", answer: "2004" },
+        { value: 500, question: "Wer erfand das World Wide Web, und an welchem Forschungszentrum?", answer: "Tim Berners-Lee am CERN in Genf" }
       ]
     }
 
@@ -83,25 +83,25 @@ const GAME_DATA = {
     {
       name: "Schätzfragen",
       questions: [
-        { value: 300, type: "estimate", timeLimit: 30, question: "Wie viele Kilometer ist die Chinesische Mauer lang? (Gesamtlänge aller Abschnitte) – Antworte nur mit einer Zahl!", answer: "21196" },
-        { value: 300, type: "estimate", timeLimit: 30, question: "Wie viele Knochen hat ein erwachsener Mensch? – Antworte nur mit einer Zahl!", answer: "206" },
-        { value: 300, type: "estimate", timeLimit: 30, question: "Wie viele Kilometer liegt die Erde durchschnittlich von der Sonne entfernt? – Antworte nur mit einer Zahl!", answer: "150000000" },
-        { value: 300, type: "estimate", timeLimit: 30, question: "Wie viele Mal schlägt das menschliche Herz durchschnittlich pro Jahr? – Antworte nur mit einer Zahl!", answer: "37500000" },
-        { value: 300, type: "estimate", timeLimit: 30, question: "Wie viele Atome befinden sich ungefähr in einem 10 cm langen menschlichen Haar? – Antworte nur mit einer Zahl!", answer: "5000000000000000000" }
+        { value: 300, type: "estimate", timeLimit: 30, question: "Wie viele Meter hoch ist das Matterhorn? – Antworte nur mit einer Zahl!", answer: "4478" },
+        { value: 300, type: "estimate", timeLimit: 30, question: "Wie viele Tasten hat ein normales Klavier? – Antworte nur mit einer Zahl!", answer: "88" },
+        { value: 300, type: "estimate", timeLimit: 30, question: "Wie viele Staaten sind Mitglied der UNO? – Antworte nur mit einer Zahl!", answer: "193" },
+        { value: 300, type: "estimate", timeLimit: 30, question: "Wie viele Meter hoch ist der Eiffelturm inklusive Antennen? – Antworte nur mit einer Zahl!", answer: "330" },
+        { value: 300, type: "estimate", timeLimit: 30, question: "Wie viele Minuten hat ein Tag? – Antworte nur mit einer Zahl!", answer: "1440" }
       ]
     },
 
     // ──────────────────────────────────────────
-    // 7. FILM & KINO
+    // 7. FILME & SERIEN
     // ──────────────────────────────────────────
     {
-      name: "Film & Kino",
+      name: "Filme & Serien",
       questions: [
-        { value: 200, question: "Welcher Schauspieler spielte den Joker in 'The Dark Knight' und starb kurz nach den Dreharbeiten?", answer: "Heath Ledger" },
-        { value: 400, question: "In welchem Film sagt jemand den berühmten Satz: «Ich sehe tote Menschen»?", answer: "The Sixth Sense (1999)" },
-        { value: 600, question: "Wie heisst der Regisseur von Inception, Interstellar und The Dark Knight?", answer: "Christopher Nolan" },
-        { value: 800, question: "In welchem Land spielt der Film «Parasite» (2019), der als erster nicht-englischsprachiger Film den Oscar für den besten Film gewann?", answer: "Südkorea" },
-        { value: 1000, question: "Wie heisst der japanische Animationsfilm von Hayao Miyazaki, der 2003 den Oscar für den besten Animationsfilm gewann?", answer: "Chihiros Reise ins Zauberland (Spirited Away)" }
+        { value: 200, question: "Wie heisst der Zauberschüler mit der blitzförmigen Narbe auf der Stirn?", answer: "Harry Potter" },
+        { value: 400, question: "In welcher Serie wird der Chemielehrer Walter White zum Drogenkoch?", answer: "Breaking Bad" },
+        { value: 600, question: "Wie heisst die Kleinstadt, in der «Stranger Things» spielt?", answer: "Hawkins (Indiana)" },
+        { value: 800, question: "Wer führte Regie bei «Pulp Fiction»?", answer: "Quentin Tarantino" },
+        { value: 1000, question: "Welcher Film gewann 1998 elf Oscars, darunter den für den besten Film?", answer: "Titanic" }
       ]
     },
 
@@ -111,39 +111,39 @@ const GAME_DATA = {
     {
       name: "Musik",
       questions: [
-        { value: 200, question: "Welche Band sang «Bohemian Rhapsody»?", answer: "Queen" },
-        { value: 400, question: "In welcher Stadt wurde das berühmte Beatles-Album «Abbey Road» aufgenommen?", answer: "London" },
-        { value: 600, question: "Wie heisst Michael Jacksons berühmter Tanzschritt, bei dem er sich scheinbar rückwärts bewegt?", answer: "Moonwalk" },
-        { value: 800, question: "Welche Sängerin ist unter dem bürgerlichen Namen Stefani Joanne Angelina Germanotta bekannt?", answer: "Lady Gaga" },
-        { value: 1000, question: "In welchem Jahr erschien Michael Jacksons Album «Thriller», das meistverkaufte Album aller Zeiten?", answer: "1982" }
+        { value: 200, question: "Welche Sängerin wird «Queen B» genannt?", answer: "Beyoncé" },
+        { value: 400, question: "Aus welchem Land kommt die Band ABBA?", answer: "Schweden" },
+        { value: 600, question: "Wie heisst der Sänger von Coldplay?", answer: "Chris Martin" },
+        { value: 800, question: "Welcher schwedische DJ landete 2013 mit «Wake Me Up» einen Welthit?", answer: "Avicii" },
+        { value: 1000, question: "Welches Orchesterinstrument hat in der Regel 47 Saiten?", answer: "Harfe (Konzertharfe)" }
       ]
     },
 
     // ──────────────────────────────────────────
-    // 9. WISSENSCHAFT & NATUR
+    // 9. SPORT
     // ──────────────────────────────────────────
     {
-      name: "Wissenschaft & Natur",
+      name: "Sport",
       questions: [
-        { value: 200, question: "Welches Tier ist das grösste Landsäugetier der Erde?", answer: "Afrikanischer Elefant" },
-        { value: 400, question: "Was misst die Richterskala?", answer: "Die Stärke von Erdbeben" },
-        { value: 600, question: "Wie heisst der Prozess, bei dem Pflanzen Sonnenlicht in Energie umwandeln?", answer: "Photosynthese" },
-        { value: 800, question: "Welches ist das einzige Metall, das bei Raumtemperatur flüssig ist?", answer: "Quecksilber (Hg)" },
-        { value: 1000, question: "Wie heisst das Phänomen, bei dem ein Quantenteilchen scheinbar gleichzeitig an zwei Orten existiert, bis es beobachtet wird?", answer: "Quantensuperposition (Schrödinger-Prinzip)" }
+        { value: 200, question: "Wie viele Spieler einer Mannschaft stehen beim Fussball gleichzeitig auf dem Feld?", answer: "11" },
+        { value: 400, question: "Welcher Schweizer Tennisspieler gewann 20 Grand-Slam-Titel im Einzel?", answer: "Roger Federer" },
+        { value: 600, question: "Wie lang ist ein Marathon genau?", answer: "42,195 km" },
+        { value: 800, question: "In welcher Sportart gibt es den «Albatros»?", answer: "Golf (3 Schläge unter Par)" },
+        { value: 1000, question: "Welcher Klub wurde von 2010 bis 2017 achtmal in Folge Schweizer Fussballmeister?", answer: "FC Basel" }
       ]
     },
 
     // ──────────────────────────────────────────
-    // 10. GESCHICHTE
+    // 10. BUNT GEMISCHT
     // ──────────────────────────────────────────
     {
-      name: "Geschichte",
+      name: "Bunt gemischt",
       questions: [
-        { value: 200, question: "In welchem Jahr entdeckte Kolumbus Amerika?", answer: "1492" },
-        { value: 400, question: "Wie hiess die erste Atombombe, die im Zweiten Weltkrieg abgeworfen wurde?", answer: "Little Boy (auf Hiroshima, 6. August 1945)" },
-        { value: 600, question: "Welches Ereignis löste offiziell den Ersten Weltkrieg aus?", answer: "Die Ermordung von Erzherzog Franz Ferdinand in Sarajevo (1914)" },
-        { value: 800, question: "Wer war der erste Mensch, der den Südpol erreichte, und in welchem Jahr?", answer: "Roald Amundsen – 1911" },
-        { value: 1000, question: "Welches antike Bauwerk liess Kaiser Hadrian in Britannien errichten, um das Römische Reich von den nördlichen Stämmen zu schützen?", answer: "Hadrianswall – fertiggestellt ca. 128 n. Chr." }
+        { value: 200, question: "Was ist die Hauptstadt von Kanada?", answer: "Ottawa" },
+        { value: 400, question: "Wie viele Zähne hat ein erwachsener Mensch inklusive Weisheitszähne?", answer: "32" },
+        { value: 600, question: "Wie heisst die Währung von Japan?", answer: "Yen" },
+        { value: 800, question: "Welcher Planet unseres Sonnensystems ist der heisseste?", answer: "Venus (nicht Merkur!)" },
+        { value: 1000, question: "Wofür stand die Abkürzung «CERN» ursprünglich?", answer: "Conseil Européen pour la Recherche Nucléaire" }
       ]
     }
 
